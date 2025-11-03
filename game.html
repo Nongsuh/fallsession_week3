@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>가위바위보</title>
+    <link rel="stylesheet" href="./game.css">
+</head>
+
+<body>
+    <div id="wrap">
+        <div class="start_screen">
+            <button id="playBtn">PLAY</button>
+            <h1>Rock Paper Scissors <br> with Compose</h1>
+        </div>
+        <div class="game_screen" style="display:none;">
+            <h1>Rock Paper Scissors with Compose</h1>
+            <button id="reset">RESET THE TOUR</button>
+            <div class="score_screen">
+                <h2>PLAYER SCORE:<span id="playerScore"> 0</span></h2>
+                <h3>COMPUTER SCORE:<span id="computerScore"> 0</span></h3>
+            </div>
+            <div class="result_texts">
+                <p id="resultText">RESULT</p>
+            </div>
+            <div class="result_screen">
+                <img id="playerImg" alt="" />
+                <p>VS</p>
+                <img id="computerImg" alt="">
+            </div>
+            <p id="inform">Choose your move, rock paper or scissors?</p>
+            <div class="select_buttons">
+                <button id="rockBtn">ROCK</button>
+                <button id="paperBtn">PAPER</button>
+                <button id="scissorsBtn">SCISSORS</button>
+            </div>
+        </div>
+    </div>
+    <script src="./game.js"></script>
+</body>
+
+</html>
